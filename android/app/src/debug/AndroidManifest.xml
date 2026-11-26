@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- En compilaciones debug permite HTTP hacia la IP local de la PC en la misma red Wi-Fi -->
+    <application android:usesCleartextTraffic="true" />
+</manifest>
